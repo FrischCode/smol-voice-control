@@ -1,0 +1,7 @@
+runtime/
+__pycache__/
+*.pyc
+*.log
+config.json
+scratch/
+*.tmp.*

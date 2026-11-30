@@ -1,0 +1,22 @@
+{
+  "audiocpp": {
+    "repo": "https://github.com/0xShug0/audio.cpp",
+    "tag": "v0.9.6",
+    "assets": {
+      "win-cpu": {
+        "file": "audio-v0.9.6-bin-windows-x64-cpu-portable.zip",
+        "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.6/audio-v0.9.6-bin-windows-x64-cpu-portable.zip",
+        "sha256": "5d2e7fe24dbec0f8267db00ab2c6ccdd24799d916cb7beef3168eb66a53a4077"
+      },
+      "linux-cpu": {
+        "file": "audio-v0.9.6-bin-ubuntu-x64-cpu-portable.tar.gz",
+        "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.6/audio-v0.9.6-bin-ubuntu-x64-cpu-portable.tar.gz",
+        "sha256": "7e447eb6b6c5dffbde9c972c11ff6f4b70442d2301ada2e10e1d9c5ec9c8ac8c"
+      }
+    },
+    "models": {
+      "asr_cpu": "parakeet_tdt_q8_0",
+      "tts": "tiny_voca_orig"
+    }
+  }
+}

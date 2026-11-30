@@ -1,0 +1,22 @@
+{
+  "backend": "cpu",
+  "asr_port": 7071,
+  "tts_port": 7072,
+  "audiocpp_server": "",
+  "asr_model": "parakeet-tdt",
+  "asr_path": "runtime/audiocpp/models/Parakeet-TDT-0.6B-v3-GGUF/parakeet-tdt-0.6b-v3-q8_0.gguf",
+  "tts_model": "tiny-voca",
+  "tts_family": "tiny_voca",
+  "tts_path": "runtime/audiocpp/models/tiny-voca-GGUF/tiny-voca-orig.gguf",
+  "tts_voice": "F2",
+  "asr_language": "en",
+  "input_device": "",
+  "output_device": "",
+  "keys": {
+    "ptt": "tab",
+    "stop_audio": "up",
+    "stop_agent": "down"
+  },
+  "tts_text_cap": 1200,
+  "voice_dir": "runtime/voice"
+}
